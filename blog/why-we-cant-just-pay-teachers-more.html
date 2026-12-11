@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Why We Can't Just Pay Teachers More | Erica C. Harris</title>
+  <meta name="description" content="If you know your teachers are underpaid, why not just pay them more? The CFO of a Montessori network answers with the actual numbers — and why childcare wages are different from everyone else's." />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Why We Can't Just Pay Teachers More | Erica C. Harris" />
+  <meta property="og:description" content="Why a modest raise costs six figures, why childcare has no productivity lever, and who is left to close the gap." />
+  <meta property="og:url" content="https://ericacharris.com/blog/why-we-cant-just-pay-teachers-more.html" />
+  <link rel="canonical" href="https://ericacharris.com/blog/why-we-cant-just-pay-teachers-more.html" />
+  <meta property="og:site_name" content="Erica C. Harris" />
+  <meta property="article:published_time" content="2026-12-11" />
+  <meta property="article:author" content="Erica C. Harris" />
+  <meta property="og:image" content="https://ericacharris.com/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Erica C. Harris, Co-Founder &amp; CFO, The Nest Montessori Network" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://ericacharris.com/og-image.jpg" />
+  <meta name="twitter:title" content="Why We Can't Just Pay Teachers More | Erica C. Harris" />
+  <meta name="twitter:description" content="Why a modest raise costs six figures, why childcare has no productivity lever, and who is left to close the gap." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --teal: #435C5F;
+      --bg: #F4FAF8;
+      --link: #3793CB;
+      --accent: #EBA35E;
+      --ink-soft: #556d70;
+      --white: #ffffff;
+      --serif: "Fraunces", Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--teal);
+      font-family: var(--sans);
+      font-size: 18px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+
+    a { color: var(--link); text-decoration: none; }
+    a:hover, a:focus-visible { text-decoration: underline; }
+    :focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 3px; }
+
+    /* NAV */
+    .topnav {
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+      max-width: 1060px; margin: 0 auto; padding: 1.25rem 16px;
+    }
+    .topnav .brand { color: var(--teal); font-weight: 700; font-family: var(--serif); font-size: 1.15rem; }
+    .topnav .brand:hover, .topnav .brand:focus-visible { text-decoration: none; }
+    .topnav .nav-links { display: flex; gap: 1.5rem; font-weight: 600; }
+
+    .wrap { width: 100%; max-width: 700px; margin: 0 auto; padding: 0 16px; }
+
+    /* ARTICLE */
+    .article { padding: 2rem 0 1rem; }
+    .article .eyebrow { margin: 0 0 1.25rem; font-size: 0.95rem; }
+    .article h1 {
+      font-family: var(--serif); font-weight: 600; color: var(--teal);
+      font-size: 2.1rem; line-height: 1.15; letter-spacing: -0.01em; margin: 0 0 0.6rem;
+    }
+    .article .post-date {
+      display: block; color: var(--link); font-weight: 600; font-size: 0.95rem;
+      padding-bottom: 1.5rem; margin-bottom: 2rem; border-bottom: 1px solid rgba(67, 92, 95, 0.3);
+    }
+    .article p { margin: 0 0 1.5rem; }
+    .article h2 {
+      font-family: var(--serif); font-weight: 600; color: var(--teal);
+      font-size: 1.5rem; line-height: 1.25; margin: 2.5rem 0 1rem;
+    }
+    .article blockquote {
+      margin: 2rem 0; padding: 0.25rem 0 0.25rem 1.25rem;
+      border-left: 3px solid var(--accent); color: var(--ink-soft); font-style: italic;
+    }
+    .article .sign { margin-top: 2.5rem; color: var(--ink-soft); font-style: italic; }
+
+    /* SOURCES */
+    .article .sources { margin-top: 2.75rem; padding-top: 1.5rem; border-top: 1px solid rgba(67, 92, 95, 0.2); }
+    .article .sources h2 { font-size: 1.1rem; margin: 0 0 0.85rem; }
+    .article .sources ol { margin: 0; padding-left: 1.25rem; }
+    .article .sources li { margin: 0 0 0.55rem; color: var(--ink-soft); font-size: 0.9rem; line-height: 1.5; }
+
+    /* ARTICLE END BAND */
+    .article-end { background: var(--white); border-top: 1px solid rgba(67, 92, 95, 0.12); padding: 2.5rem 0; }
+    .article-end .more { margin: 0 0 1.5rem; font-weight: 600; }
+    .author-bio { display: flex; align-items: center; gap: 1rem; }
+    .author-bio img {
+      width: 60px; height: 60px; border-radius: 50%; object-fit: cover; object-position: center top; flex: none;
+      border: 2px solid #fff; box-shadow: 0 4px 14px rgba(67, 92, 95, 0.18);
+    }
+    .author-bio p { margin: 0; color: var(--ink-soft); font-size: 0.95rem; }
+
+    /* FOOTER */
+    footer { border-top: 1px solid rgba(67, 92, 95, 0.14); padding: 2.5rem 0 3rem; text-align: center; }
+    .copyright { margin: 0; color: var(--ink-soft); font-size: 0.9rem; }
+
+    @media (min-width: 600px) {
+      body { font-size: 19px; }
+      .article h1 { font-size: 2.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="topnav" aria-label="Primary">
+    <a class="brand" href="../index.html">Erica C. Harris</a>
+    <div class="nav-links">
+      <a href="index.html">Writing</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <article class="article">
+      <p class="eyebrow"><a href="index.html">&larr; All writing</a></p>
+      <h1>Why We Can't Just Pay Teachers More</h1>
+      <time class="post-date" datetime="2026-12-11">December 11, 2026</time>
+
+      <p>A few weeks ago I wrote about the people who care for your children, and I asked families to extend them the same grace we extend our own people, because they are doing their absolute best at work that matters enormously and pays modestly. Since then I have been sitting with the question that post leaves hanging in the air, the one I would be asking if I were reading it: if you know your teachers are underpaid, why don't you just pay them more?</p>
+
+      <p>I am the CFO, so let me answer it the way I answer everything, with the actual numbers.</p>
+
+      <h2>What a $2 Raise Actually Costs</h2>
+
+      <p>Right now we have about 20 staff on payroll. If I gave every one of them a $2 per hour raise tomorrow, which most people would consider a modest bump, that costs about $6,900 a month in wages, and once employer payroll taxes are added it lands around $7,500 a month, which is roughly $90,000 a year. And here is the part that matters: we are not even fully staffed right now. A fully staffed campus for us is 28 to 30 people, and at full staffing that same $2 raise costs somewhere between $125,000 and $130,000 every single year.</p>
+
+      <p>So where does $130,000 come from? There are only two places it can come from, the families or the school, and I have written at length about why the school's margin cannot absorb it. Spread across a completely full school, which for us would be about 195 children, that raise works out to roughly $55 more per family, every month, forever. And that assumes a full school, and most schools are never 100 percent full 100 percent of the time, so the real number families would absorb is always higher. And that $55 covers the wage increase alone, it does nothing for insurance going up, rent going up, or food going up, so it would sit on top of the normal annual tuition adjustment we already have to make just to keep pace with rising costs.</p>
+
+      <h2>Why Childcare Wages Are Different From Everyone Else's</h2>
+
+      <p>In most industries, when wages rise, businesses find ways to offset the cost over time, through better tools, technology, or one employee serving more customers, so the raise gets spread across more revenue. Childcare cannot do that, because the law, rightly, sets strict ratios of adults to children, which means one teacher can never care for more children than the ratio allows, no matter how experienced or well paid she becomes. There is no productivity lever to pull, because the product is a human being holding your baby, and there is no efficient version of that. So every raise lands dollar for dollar on the same small group of families, and it multiplies across every classroom in the building.</p>
+
+      <p>This is why the entire industry is stuck where it is. The median wage for childcare workers nationally is $15.41 an hour, and the median wage for early childhood educators is lower than 97 percent of all other occupations in this country. Forty-three percent of early educators' families rely on public assistance like food stamps and Medicaid. The people we trust with our children during the most important developmental years of their lives qualify for food stamps. That is the industry I am writing to you from.</p>
+
+      <h2>What We Do Instead</h2>
+
+      <p>Because we cannot responsibly hand out $130,000 raises, we put money where it compounds. We start our assistants above the local market and we meet or exceed what lead teachers are currently making when they interview. Our leads get almost eight weeks of paid time off and our assistants almost six, we offer medical, dental, vision, and a 401k, and staff receive free or deeply discounted childcare. And when we invest in a teacher's Montessori credential, that investment runs close to $18,000 per teacher. None of that shows up in an hourly rate, and all of it is real money aimed at the same goal, keeping good people in classrooms.</p>
+
+      <h2>So Who Closes the Gap?</h2>
+
+      <p>Honestly, I do not know, and I distrust anyone who claims it is simple. Families cannot pay $55 more a month forever. Schools cannot absorb six figures. We started a nonprofit, the Wingspan Opportunity Foundation, that helps subsidize Montessori tuition for Texas families case by case, and I am proud of it, but a scholarship fund does not rewrite the economics of an entire industry. Employers benefit directly when their workforce has reliable childcare, but many are fighting their own battles, and it is not fair for me to assume their margins are any better than mine.</p>
+
+      <p>Which leaves the public conversation, and here I will say something that may ruffle feathers. In 2019, Texas required school districts to provide full-day pre-K to eligible 4-year-olds, and childcare providers across the state say the expansion pulled children away from their programs. One longtime provider put it plainly: you cannot compete with free. The 3 and 4 year olds are what make infant classrooms financially survivable, so when the public system takes them, it is not just competition, it quietly destabilizes the care available for babies. I would love to see those public dollars help families afford quality early education wherever it happens, in partnership with schools like ours rather than in competition with us, and I say that as a school that already partners with the public pre-K system, because there are 2.3 million Texas children under six and not enough slots in pre-K and childcare combined to serve them all. There really is enough need for all of us.</p>
+
+      <p>And one more irony I cannot leave out as a finance person. Texas has no personal income tax, so the state and its local governments run almost entirely on sales taxes and property taxes, and that mix hits lower earners hardest. Texas has the 7th most regressive state and local tax system in the country, where households in the lowest income quintile pay an effective rate of 12.8 percent of their income, higher than any other income group. The teachers earning $15 an hour are also the Texans paying the highest share of their income in taxes. We ask the most of the people we pay the least, twice.</p>
+
+      <h2>The Part the Numbers Cannot Hold</h2>
+
+      <p>A few weeks ago, one of our teachers stayed more than an hour past closing with a child whose parent was running late. Nobody asked her to. She is salaried, so that hour added nothing to her paycheck, and she knew it would not when she decided to stay. She knows the family, she knows the season they are in, and she decided the right thing to do was to sit with that child and make the wait feel like nothing at all.</p>
+
+      <p>That is who the raise is for. I do not have the answer yet, but every time I sit down with these numbers, I am thinking about her, and about every teacher like her who gives more than any paycheck in this industry has ever reflected.</p>
+
+      <p class="sign">Erica Harris</p>
+
+      <section class="sources" aria-labelledby="sources-heading">
+        <h2 id="sources-heading">Sources</h2>
+        <ol>
+          <li><a href="https://www.bls.gov/OOH/personal-care-and-service/childcare-workers.htm" target="_blank" rel="noopener">BLS Occupational Outlook, Childcare Workers</a></li>
+          <li><a href="https://hechingerreport.org/?p=104716" target="_blank" rel="noopener">The Hechinger Report on the Early Childhood Workforce Index</a></li>
+          <li><a href="https://ccf.georgetown.edu/2025/04/21/medicaid-is-a-critical-support-for-the-early-childhood-education-workforce/" target="_blank" rel="noopener">Georgetown University CCF</a></li>
+          <li><a href="https://www.tpr.org/education/2026-09-08/as-texas-expands-public-pre-k-longtime-childcare-providers-struggle-to-keep-their-place" target="_blank" rel="noopener">KERA/Texas Public Radio on Texas pre-K expansion</a></li>
+          <li><a href="https://api.texastribune.org/2024/10/01/texas-child-care-industry-public-schools/" target="_blank" rel="noopener">The Texas Tribune on childcare and public schools</a></li>
+          <li><a href="https://itep.org/whopays/texas-who-pays-7th-edition/" target="_blank" rel="noopener">ITEP, Who Pays? Texas</a></li>
+        </ol>
+      </section>
+    </article>
+  </main>
+
+  <section class="article-end">
+    <div class="wrap">
+      <p class="more"><a href="index.html">&larr; More essays</a></p>
+      <div class="author-bio">
+        <img src="../headshot.jpg" alt="Erica C. Harris" />
+        <p>Erica C. Harris is the Co-Founder and CFO of The Nest, a Cognia-accredited network of Montessori schools in Central Texas. <a href="../index.html">About &rarr;</a></p>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="wrap">
+      <p class="copyright">&copy; 2026 Erica C. Harris</p>
+    </div>
+  </footer>
+</body>
+</html>
